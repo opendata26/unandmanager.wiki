@@ -1,3 +1,4 @@
+## Only for 32gb wiiu's (8gb support next week)
 ### linux
 First download and extract [this](https://github.com/opendata26/Nand-Manager/releases).
 Secondly run sudo lsblk in the terminal and put your sdcard in then run sudo lsblk again and note down the the new entry (like sdb).
